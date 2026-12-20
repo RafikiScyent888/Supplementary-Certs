@@ -22,7 +22,7 @@ import { createServer } from "http";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PW = process.env.PW || "/opt/node22/lib/node_modules/playwright/index.mjs";
-const CHROME = process.env.CHROME || "/opt/pw-browsers/chromium-1194/chrome-linux/chrome";
+const CHROME = process.env.CHROME || "/opt/pw-browsers/chromium";
 
 const EXPECT = [
   ["Physical Security & Resiliency", "https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-Design-/"],   /* the first one, at the owner's word (16 October 2026). The repo is Physical-Security-and-Resiliency-Design-: the address first given left out "Design" and went nowhere */
@@ -109,7 +109,7 @@ async function run(dir, port) {
         const fg = tile.fg.match(/\d+/g).map(Number);
         if (lum(fg) < 0.5) fail("tile", `tile lettering is dark (${tile.fg}); indigo needs light lettering`);
         /* 3. footer */
-        const foot = (await page.textContent("footer .disclaimer")).replace(/\s+/g, " ").trim();
+        const foot = (await page.textContent("#cwp-footer")).replace(/\s+/g, " ").trim();
         if (foot !== FOOTER) fail("footer", `footer wording differs: "${foot.slice(0, 80)}…"`);
       }
 

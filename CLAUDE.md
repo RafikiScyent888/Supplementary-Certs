@@ -35,3 +35,18 @@ students to a different list from the one they came from.
 footer, AAA on painted pixels desk and phone at rest and hovered, no sideways
 scroll); `--plant` runs eleven planted mistakes, all caught. When a link is
 added, add it to `EXPECT`.
+
+## The accreditation pass (20 December 2026)
+
+The owner asked what was next for accreditation and said yes to the program footer on every site ("Yes finish the accreditation",
+20 December 2026). Every page was measured as it opens (desk and phone), after every press, with every link and button reached by Tab
+and hovered, on a device set to dark, and for the footer, covers, words hidden by the layout, width and outside fetches. Before: 0 of 31 runs under the floor as the page opened and on a dark device, none after presses or with focus and hover; covers, hidden words, width and outside fetches clear. Only the footer failed: the program's words, but in a 512px column. After: the same zeros, and the footer passes.
+- **The program footer** in its own navy band, in place of a footer that had the program's words in a 512px column (`footer { max-width:
+  32rem }`); the old `footer` rules went with it, since they would have styled the program footer too. The page's own check
+  (`verify/page.mjs`) reads the words from `#cwp-footer` now and names the browser where the November rebuild put it; its plants all
+  caught (11).
+
+## Checks: `verify/` (need Playwright and Chromium; not needed to run the site)
+
+`bash verify/all.sh` runs the program's tools on every page (see CySA-Sims' and Network-Sims' CLAUDE.md for how each works and was
+calibrated), then its own `verify/page.mjs`. Each was shown to catch planted faults before its pass was trusted.
