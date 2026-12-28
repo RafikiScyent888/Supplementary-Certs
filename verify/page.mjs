@@ -26,6 +26,7 @@ const CHROME = process.env.CHROME || "/opt/pw-browsers/chromium";
 
 const EXPECT = [
   ["Physical Security & Resiliency", "https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-Design-/"],   /* the first one, at the owner's word (16 October 2026). The repo is Physical-Security-and-Resiliency-Design-: the address first given left out "Design" and went nowhere */
+  ["The Hephaestian Chaos", "https://rafikiscyent888.github.io/The-Hephaestian-Chaos-/"],   /* the second, once its first slice was live (28 December 2026): the plan settled with the owner, 24 December 2026 */
 ];
 const FOOTER = "Cyber Warrior Program — built by an instructor, for students, to make certification study more interactive. For educational purposes only. Not affiliated with, endorsed by, or sponsored by CompTIA®. All trademarks belong to their respective owners.";
 
@@ -133,6 +134,8 @@ async function run(dir, port) {
 
 const PLANTS = {
   wrongurl: { catches: "links", fn: s => s.replace('href="https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-Design-/"', 'href="https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-/"') },   /* the address first given, which has no site behind it */
+  chaoshyphens: { catches: "links", fn: s => s.replace("            The Hephaestian Chaos\n", "            The-Hephaestian-Chaos-\n") },   /* the repository's name shown: the site never shows its hyphens (the owner, 24 December 2026) */
+  chaosurl: { catches: "links", fn: s => s.replace('href="https://rafikiscyent888.github.io/The-Hephaestian-Chaos-/"', 'href="https://rafikiscyent888.github.io/The-Hephaestian-Chaos/"') },   /* the address without its trailing hyphen goes nowhere */
   nolink: { catches: "links", fn: s => s.replace(/        <li>\s*<a href="https:\/\/rafikiscyent888\.github\.io\/Physical-Security-and-Resiliency-Design-\/"[\s\S]*?<\/li>\n/, "") },
   renamed: { catches: "links", fn: s => s.replace("Physical Security &amp; Resiliency\n", "Physical Security\n") },
   sametab: { catches: "links", fn: s => s.replace('Physical-Security-and-Resiliency-Design-/" target="_blank"', 'Physical-Security-and-Resiliency-Design-/"') },

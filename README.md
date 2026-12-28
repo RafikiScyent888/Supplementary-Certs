@@ -13,9 +13,11 @@ This is the "Full Tile" page for the Supplementary Certs tile in the
 | Resource | What it is | Link |
 | --- | --- | --- |
 | Physical Security & Resiliency | The PSRDM Study Hub: a study guide and interactive test bank for the VA Physical Security and Resiliency Design Manual | https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-Design-/ |
+| The Hephaestian Chaos | A hands-on lab for Network+, Security+ (V8) and CySA+ in one made-up enterprise, learned from the CIO's chair down to the cable | https://rafikiscyent888.github.io/The-Hephaestian-Chaos-/ |
 
 Physical Security & Resiliency is the first, at the owner's word (16 October
-2026). More are to come: a link added here goes on the Command Center's tile
+2026). The Hephaestian Chaos is the second (28 December 2026, once its first
+slice was live, as its plan set out). More are to come: a link added here goes on the Command Center's tile
 in the same sitting, and the other way round, or the two lists drift apart.
 
 ## Colour

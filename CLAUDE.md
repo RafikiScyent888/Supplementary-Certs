@@ -26,6 +26,13 @@ links, the full footer.
   confirmed the address. The check's `wrongurl` plant is that old address.
 - Its description is in the site's own words (its README and page meta):
   study guide and test bank for the VA PSRDM, ten chapters, 160 questions.
+- The second link, 28 December 2026: **The Hephaestian Chaos**
+  (https://rafikiscyent888.github.io/The-Hephaestian-Chaos-/), added once its
+  first slice was live, as the plan settled with the owner on 24 December
+  2026 set out. The repository keeps its hyphens (GitHub's name) but the site
+  never shows them (the owner), so the link reads "The Hephaestian Chaos";
+  the check plants the hyphenated name (`chaoshyphens`) and the address
+  without its trailing hyphen (`chaosurl`), which goes nowhere. 13 plants.
 
 **Keep in step:** a link added here is added to the hub's tile in the same
 sitting (and its `verify/page.mjs` lists), or the Full Tile button sends
@@ -33,7 +40,7 @@ students to a different list from the one they came from.
 
 **Checks:** `node verify/page.mjs` (links, indigo tile with light lettering,
 footer, AAA on painted pixels desk and phone at rest and hovered, no sideways
-scroll); `--plant` runs eleven planted mistakes, all caught. When a link is
+scroll); `--plant` runs thirteen planted mistakes, all caught. When a link is
 added, add it to `EXPECT`.
 
 ## The accreditation pass (20 December 2026)
