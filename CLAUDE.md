@@ -32,7 +32,15 @@ links, the full footer.
   2026 set out. The repository keeps its hyphens (GitHub's name) but the site
   never shows them (the owner), so the link reads "The Hephaestian Chaos";
   the check plants the hyphenated name (`chaoshyphens`) and the address
-  without its trailing hyphen (`chaosurl`), which goes nowhere. 13 plants.
+  without its trailing hyphen (`chaosurl`), which goes nowhere.
+- The third link, 31 December 2026: **CE Hacker Advanced**
+  (https://rafikiscyent888.github.io/CE-Hacker-Advanced/), the tile page for
+  the CEH study resources (RafikiScyent888/CE-Hacker-Advanced), added once its
+  first site, the acronyms, was live. The owner, 30 December 2026: it "lives
+  under the Supplementary Certs tile with its own tile and repos". The site's
+  name has no hyphens (the owner); the check plants the hyphenated name
+  (`cehhyphens`) and a link straight to the acronyms instead of the tile page
+  (`cehurl`). 15 plants.
 
 **Keep in step:** a link added here is added to the hub's tile in the same
 sitting (and its `verify/page.mjs` lists), or the Full Tile button sends
@@ -40,7 +48,7 @@ students to a different list from the one they came from.
 
 **Checks:** `node verify/page.mjs` (links, indigo tile with light lettering,
 footer, AAA on painted pixels desk and phone at rest and hovered, no sideways
-scroll); `--plant` runs thirteen planted mistakes, all caught. When a link is
+scroll); `--plant` runs fifteen planted mistakes, all caught. When a link is
 added, add it to `EXPECT`.
 
 ## The accreditation pass (20 December 2026)

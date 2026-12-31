@@ -27,6 +27,7 @@ const CHROME = process.env.CHROME || "/opt/pw-browsers/chromium";
 const EXPECT = [
   ["Physical Security & Resiliency", "https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-Design-/"],   /* the first one, at the owner's word (16 October 2026). The repo is Physical-Security-and-Resiliency-Design-: the address first given left out "Design" and went nowhere */
   ["The Hephaestian Chaos", "https://rafikiscyent888.github.io/The-Hephaestian-Chaos-/"],   /* the second, once its first slice was live (28 December 2026): the plan settled with the owner, 24 December 2026 */
+  ["CE Hacker Advanced", "https://rafikiscyent888.github.io/CE-Hacker-Advanced/"],   /* the third, the CEH tile page, once its acronyms were live (31 December 2026): the owner, 30 December 2026, "it lives under the Supplementary Certs tile with its own tile" */
 ];
 const FOOTER = "Cyber Warrior Program — built by an instructor, for students, to make certification study more interactive. For educational purposes only. Not affiliated with, endorsed by, or sponsored by CompTIA®. All trademarks belong to their respective owners.";
 
@@ -136,6 +137,8 @@ const PLANTS = {
   wrongurl: { catches: "links", fn: s => s.replace('href="https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-Design-/"', 'href="https://rafikiscyent888.github.io/Physical-Security-and-Resiliency-/"') },   /* the address first given, which has no site behind it */
   chaoshyphens: { catches: "links", fn: s => s.replace("            The Hephaestian Chaos\n", "            The-Hephaestian-Chaos-\n") },   /* the repository's name shown: the site never shows its hyphens (the owner, 24 December 2026) */
   chaosurl: { catches: "links", fn: s => s.replace('href="https://rafikiscyent888.github.io/The-Hephaestian-Chaos-/"', 'href="https://rafikiscyent888.github.io/The-Hephaestian-Chaos/"') },   /* the address without its trailing hyphen goes nowhere */
+  cehhyphens: { catches: "links", fn: s => s.replace("            CE Hacker Advanced\n", "            CE-Hacker-Advanced\n") },   /* the repository's name shown: the site never shows its hyphens (the owner, 30 December 2026) */
+  cehurl: { catches: "links", fn: s => s.replace('href="https://rafikiscyent888.github.io/CE-Hacker-Advanced/"', 'href="https://rafikiscyent888.github.io/CE-Hacker-Advanced-Acronyms/"') },   /* the tile's link must go to the tile page, not straight to one of its sites */
   nolink: { catches: "links", fn: s => s.replace(/        <li>\s*<a href="https:\/\/rafikiscyent888\.github\.io\/Physical-Security-and-Resiliency-Design-\/"[\s\S]*?<\/li>\n/, "") },
   renamed: { catches: "links", fn: s => s.replace("Physical Security &amp; Resiliency\n", "Physical Security\n") },
   sametab: { catches: "links", fn: s => s.replace('Physical-Security-and-Resiliency-Design-/" target="_blank"', 'Physical-Security-and-Resiliency-Design-/"') },
